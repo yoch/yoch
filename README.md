@@ -29,12 +29,12 @@ A lightweight French reranker for pharmacy search. It reorders candidate drugs f
 *   *Tech:* DistilCamemBERT, Cross-Encoder Fine-tuning, Hugging Face.
 
 #### 🗣️ [tiny-voca-french](https://huggingface.co/ymelka/tiny-voca-french)
-A 4.5M-parameter French text-to-speech model with five voices, trained from scratch on the [tiny-voca](https://github.com/n4ze3m/tiny-voca) architecture. It runs about 30x faster than real time on four CPU threads, and fully in the browser with no server: [try the demo](https://huggingface.co/spaces/ymelka/tiny-voca-french).
-*   **Focus:** A tested French pronunciation layer over eSpeak NG (liaisons, elisions, words it gets wrong), and a browser port that yields the same phonemes as the training pipeline.
-*   *Tech:* PyTorch, ONNX Runtime Web, WebAssembly, Pyodide.
+A 2.5M-parameter French text-to-speech model with five voices, built on the [tiny-voca](https://github.com/n4ze3m/tiny-voca) architecture with many refinements (lightweight ConvNeXt decoder, spectral harmonic vocoder predicting amplitude and phase) and trained from scratch. It runs about 265x faster than real time on a single CPU thread (Apple Silicon), and fully in the browser with no server: [try the demo](https://huggingface.co/spaces/ymelka/tiny-voca-french).
+*   **Focus:** A French pronunciation layer over eSpeak NG (liaisons, elisions, words it gets wrong), and a pure JavaScript engine running a 6 MB quantized model.
+*   *Tech:* PyTorch, ONNX Runtime, GGUF, JavaScript, WebAssembly.
 
 #### 🧩 [cursor-cloud-mcp](https://github.com/yoch/cursor-cloud-mcp)
-A local stdio MCP server to launch, follow up, supervise and track the cost of a fleet of Cursor Cloud Agents from Claude Code, Codex CLI or OpenCode. 19 tools, published on PyPI; write and delete operations are disabled by default.
+A local stdio MCP server to launch, follow up, supervise and track the cost of a fleet of Cursor Cloud Agents from Claude Code, Codex CLI or OpenCode. 21 tools, published on PyPI; write and delete operations are disabled by default.
 *   *Tech:* Python, MCP, REST API.
 
 ### MQTT & IoT
@@ -55,7 +55,7 @@ A Modbus-to-MQTT gateway for reliable telemetry ingestion in production environm
 ### Search, Data & ML
 
 #### 🔍 [frozenminisearch](https://github.com/yoch/frozenminisearch)
-A lightweight, immutable full-text search index for Node.js with a MiniSearch-compatible API, using a fraction of the RAM.
+A lightweight, immutable full-text search index for Node.js and browsers, with a MiniSearch-compatible API and typically around 95% less index RAM than MiniSearch. [Live demo](https://yoch.github.io/frozenminisearch/demo/).
 *   **Focus:** Ultra-low RAM footprint, zero-dependency, binary snapshot support, and heavy performance benchmarking.
 *   *Tech:* TypeScript, Algorithmic Tries, Levenshtein Distance, Benchmarking Suites.
 
@@ -68,6 +68,21 @@ A REST API over the public French drug databases (human drugs from BDPM, veterin
 Fast Self-Organizing Maps (Kohonen maps) for sparse, high-dimensional data such as text, with online and parallel batch algorithms, command-line tools and a Python package. Described in a [published paper](https://doi.org/10.5220/0006499500540063).
 *   **Focus:** Time complexity that depends on non-zero values only, much faster than the classical algorithm on very sparse datasets.
 *   *Tech:* C++, OpenMP, Python bindings, LIBSVM format.
+
+### Optimization & Solvers
+
+#### 🧬 [libga](https://github.com/yoch/libga)
+A header-only C++17 genetic and memetic algorithm engine, specialized in several fields at once: one common core, with dedicated operators and local search for each problem family.
+*   **Combinatorial:** Routing (TSP, CVRP, VRPTW), flow-shop scheduling, graph coloring, MAX-SAT, quadratic assignment.
+*   **Black-box:** Continuous, constrained and multi-objective optimization, with surrogate models (Bayesian optimization) for expensive evaluations.
+*   **Focus:** Strong problem-specific operators (EAX and Lin-Kernighan for TSP, SWAP\* and route exchange for vehicle routing, TabuCol for graph coloring), exceptional speed, and reproducible runs.
+*   *Tech:* C++17, Memetic Algorithms, Gaussian Processes, Python bindings.
+
+### Other Libraries
+
+*   **[pykuwahara](https://github.com/yoch/pykuwahara):** Kuwahara filter for Python (NumPy + OpenCV), for edge-preserving smoothing and painterly effects.
+*   **[ahocora](https://github.com/yoch/ahocora):** Fast Aho-Corasick multi-pattern string matching for Python, with a C/SIMD backend and a pure-Python fallback.
+*   **[svmloader](https://github.com/yoch/svmloader):** Fast Cython loader for libsvm / svmlight sparse data files.
 
 ---
 
