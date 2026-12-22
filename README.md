@@ -75,7 +75,7 @@ Fast Self-Organizing Maps (Kohonen maps) for sparse, high-dimensional data such 
 A header-only C++17 genetic and memetic algorithm engine, specialized in several fields at once: one common core, with dedicated operators and local search for each problem family.
 *   **Combinatorial:** Routing (TSP, CVRP, VRPTW), flow-shop scheduling, graph coloring, MAX-SAT, quadratic assignment.
 *   **Black-box:** Continuous, constrained and multi-objective optimization, with surrogate models (Bayesian optimization) for expensive evaluations.
-*   **Focus:** Strong problem-specific operators (EAX and Lin-Kernighan for TSP, SWAP\* and route exchange for vehicle routing, TabuCol for graph coloring), excellent performance, and reproducible runs from a fixed seed and work budget.
+*   **Focus:** Strong problem-specific operators (EAX and Lin-Kernighan for TSP, SWAP\* and route exchange for vehicle routing, TabuCol for graph coloring), exceptional speed, and reproducible runs.
 *   *Tech:* C++17, Memetic Algorithms, Gaussian Processes, Python bindings.
 
 ### Other Libraries
