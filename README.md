@@ -30,7 +30,7 @@ A lightweight French reranker for pharmacy search. It reorders candidate drugs f
 
 #### 🗣️ [tiny-voca-french](https://huggingface.co/ymelka/tiny-voca-french)
 A 2.5M-parameter French text-to-speech model with five voices, built on [tiny-voca](https://github.com/n4ze3m/tiny-voca) and trained from scratch. It runs about 265x faster than real time on a single CPU thread (Apple Silicon), and fully in the browser with no server: [try the demo](https://huggingface.co/spaces/ymelka/tiny-voca-french).
-*   **Focus:** A 44% smaller second version with a harmonic vocoder that removes the buzz on low voices, a French pronunciation layer over eSpeak NG (liaisons, elisions, words it gets wrong), and a pure JavaScript engine running a 6 MB quantized model.
+*   **Focus:** A harmonic vocoder, a French pronunciation layer over eSpeak NG (liaisons, elisions, words it gets wrong), and a pure JavaScript engine running a 6 MB quantized model.
 *   *Tech:* PyTorch, ONNX Runtime, GGUF, JavaScript, WebAssembly.
 
 #### 🧩 [cursor-cloud-mcp](https://github.com/yoch/cursor-cloud-mcp)
@@ -80,8 +80,8 @@ A header-only C++17 optimization engine that is a specialist in several fields a
 
 ### Other Libraries
 
-*   **[ahocora](https://github.com/yoch/ahocora):** Fast Aho-Corasick multi-pattern string matching for Python, with a C/SIMD backend and a pure-Python fallback.
 *   **[pykuwahara](https://github.com/yoch/pykuwahara):** Kuwahara filter for Python (NumPy + OpenCV), for edge-preserving smoothing and painterly effects.
+*   **[ahocora](https://github.com/yoch/ahocora):** Fast Aho-Corasick multi-pattern string matching for Python, with a C/SIMD backend and a pure-Python fallback.
 *   **[svmloader](https://github.com/yoch/svmloader):** Fast Cython loader for libsvm / svmlight sparse data files.
 
 ---
