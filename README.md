@@ -72,7 +72,7 @@ Fast Self-Organizing Maps (Kohonen maps) for sparse, high-dimensional data such 
 ### Optimization & Solvers
 
 #### 🧬 [libga](https://github.com/yoch/libga)
-A header-only C++17 optimization engine that is a specialist in several fields at once: one common core, with dedicated operators and local search for each problem family, instead of a single generic genetic algorithm.
+A header-only C++17 genetic and memetic algorithm engine, specialized in several fields at once: one common core, with dedicated operators and local search for each problem family.
 *   **Combinatorial:** Routing (TSP, CVRP, VRPTW), flow-shop scheduling, graph coloring, MAX-SAT, quadratic assignment.
 *   **Black-box:** Continuous, constrained and multi-objective optimization, with surrogate models (Bayesian optimization) for expensive evaluations.
 *   **Focus:** No allocation in hot loops, reproducible runs, and published benchmarks against specialized solvers, losses included.
